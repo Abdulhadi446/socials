@@ -1,0 +1,6 @@
+faster-whisper>=1.1.0
+gradio>=5.0,<6.0
+pillow>=10.1
+numpy>=1.24
+urdu-g2p>=2.0.1
+unidecode>=1.4.0
