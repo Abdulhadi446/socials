@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local app output / logs
+nohup.out
+*.log
+
+# Rendered outputs (keep sources, scripts and reference assets)
+out/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
